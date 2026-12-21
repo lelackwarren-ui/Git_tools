@@ -11,6 +11,7 @@ alias gcm='git commit -m'
 alias gp='git push'
 alias gpl='git pull'
 alias gf='git fetch --all --prune'
+alias gcl='git clone'
 
 alias gd='git diff'
 alias gds='git diff --staged'
